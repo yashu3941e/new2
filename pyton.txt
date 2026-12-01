@@ -1,0 +1,10 @@
+from collection import counter
+file = input ("Enter the file name:")
+with open (file name , "r") as file:
+    text file . read() . lower()
+words = text.split()
+frequncy = counter (words)
+top_10 = freuency . most . common(10)
+print ("10 Most Frequently Appearing Words:")
+for word , count in top_10:
+    print (word; ":", count)
